@@ -183,9 +183,10 @@
   .powered-by-light{text-align:center;padding:36px 0 10px;font-size:.8rem;color:#8b9a9c;}
   .footer-legal{text-align:center;padding:0 0 36px;font-size:.8rem;color:#8b9a9c;}
   .footer-legal a{color:var(--teal-deep);text-decoration:none;}
-  .powered-by-light b{font-family:'Forum',serif;font-weight:400;text-transform:uppercase;letter-spacing:1.5px;color:var(--teal-deep);}
-  .powered-by-light a{text-decoration:none;}
-  .powered-by-light a:hover b{text-decoration:underline;}
+  .powered-by-light b{font-family:'Inter',sans-serif;font-weight:600;letter-spacing:.12em;color:var(--ink);transition:color .3s;}
+  .powered-by-light a{text-decoration:none;display:inline-flex;align-items:center;gap:7px;margin-left:4px;vertical-align:middle;}
+  .powered-by-light svg{width:22px;height:15px;}
+  .powered-by-light a:hover b{color:var(--teal-deep);}
 
   .empty-state{
     text-align:center;background:#fff;border-radius:22px;padding:70px 30px;box-shadow:var(--shadow);
@@ -272,7 +273,7 @@
 
     <div id="checkoutContent"></div>
 
-    <div class="powered-by-light">Powered by <a href="https://dgpulido2000-eng.github.io/nexo-growth-web/" target="_blank" rel="noopener"><b>NEXO GROWTH</b></a></div>
+    <div class="powered-by-light">Powered by <a href="https://dgpulido2000-eng.github.io/nexo-growth-web/" target="_blank" rel="noopener" aria-label="Nexo Growth"><svg viewBox="0 0 38 26" fill="none" aria-hidden="true"><path d="M1 25 L12 9 L17 15 L24 3 L37 25 Z" fill="url(#nexoGrad)"/><path d="M21.5 7 L24 3 L26.6 7.4 L24.6 6.4 L23 7.6 Z" fill="#fff"/><defs><linearGradient id="nexoGrad" x1="0" y1="0" x2="38" y2="26" gradientUnits="userSpaceOnUse"><stop stop-color="#00C805"/><stop offset="1" stop-color="#5BFF6A"/></linearGradient></defs></svg><b>NEXO GROWTH</b></a></div>
     <div class="footer-legal"><a href="terminos.html" data-i18n="footer.terms">Términos de servicio</a> · <a href="privacidad.html" data-i18n="footer.privacy">Política de privacidad</a></div>
   </div>
 </main>
