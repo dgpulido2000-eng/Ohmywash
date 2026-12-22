@@ -8,7 +8,10 @@
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <title>Mobile Car Detailing Service in Atlanta | Oh My Wash</title>
 <meta name="description" content="Mobile car detailing, ceramic coating and paint correction at your home or office in Atlanta. See options and prices and book online with Oh My Wash.">
-<link rel="canonical" href="https://ohmywashdetailing.com/servicios.html">
+<!-- Sin href por defecto: cada servicio fija su propia URL canónica por JS
+     (abajo). Antes apuntaba a servicios.html como relleno, lo que le decía a
+     Google que las 15 páginas de servicio eran copias de servicios.html. -->
+<link rel="canonical">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Oh My Wash">
 <meta property="og:title" content="Mobile Car Detailing Service in Atlanta | Oh My Wash">
@@ -883,6 +886,8 @@
 
   function renderService() {
     if (!serviceRaw) {
+      document.querySelector('link[rel="canonical"]').setAttribute('href', 'https://ohmywashdetailing.com/servicios.html');
+      document.querySelector('meta[name="robots"]')?.setAttribute('content', 'noindex');
       contentEl.innerHTML = `
         <div class="not-found">
           <h1 class="service-title">${translations[currentLang]['service.notFoundTitle']}</h1>
